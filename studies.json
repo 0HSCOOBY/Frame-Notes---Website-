@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Available Light",
+    "note": "Look for the brightest patch in the frame. How does it direct your eye before anyone speaks?",
+    "show": "Atlanta",
+    "showId": 6508,
+    "episode": "The Big Bang",
+    "episodeId": 858771,
+    "still": "still-0.jpg",
+    "url": "https://www.tvmaze.com/episodes/858771/atlanta-1x01-the-big-bang"
+  },
+  {
+    "title": "Negative Space",
+    "note": "Sketch where each person stands. What does the empty space between them suggest?",
+    "show": "Severance",
+    "showId": 44933,
+    "episode": "Good News About Hell",
+    "episodeId": 2238231,
+    "still": "still-1.jpg",
+    "url": "https://www.tvmaze.com/episodes/2238231/severance-1x01-good-news-about-hell"
+  },
+  {
+    "title": "Close Quarters",
+    "note": "Track when a close-up interrupts a wider shot. What changes in the rhythm?",
+    "show": "The Bear",
+    "showId": 54198,
+    "episode": "System",
+    "episodeId": 2328025,
+    "still": "still-2.jpg",
+    "url": "https://www.tvmaze.com/episodes/2328025/the-bear-1x01-system"
+  }
+]

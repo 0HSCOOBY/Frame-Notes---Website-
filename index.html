@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Frame Notes — filmmaker studies</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head><body>
+<header><div class="brand"><b aria-hidden="true">◩</b> Frame Notes</div><a href="#gallery">Gallery</a><a href="#board">Study board</a></header>
+<main><form id="search" role="search"><label for="query">Find a TV reference</label><div class="field"><input type="search" id="query" placeholder="Search for a show by title…" required><button>Search shows</button></div></form>
+<section id="lookup" hidden><h2>Search results</h2><p id="status" role="status"></p><div id="results"></div></section>
+<section id="gallery"><div class="heading"><h1>Project gallery<span>.</span></h1><p>Film stills & episode studies</p></div><div id="projects"></div></section>
+<section id="board"><div><h2>Scene-study board</h2><p>Save episodes to plan your next shoot. Stored on this device.</p></div><div><strong id="count"></strong><canvas id="chart" width="230" height="12" aria-labelledby="count"></canvas></div><ul id="saved"></ul></section>
+</main><footer>Frame Notes <a href="https://www.tvmaze.com/api">Data & reference stills from TVmaze</a></footer>
+<dialog id="panel" aria-labelledby="pt"><button id="close" aria-label="Close panel">Close ×</button><h2 id="pt" tabindex="-1"></h2><div id="body"></div></dialog></body></html>
